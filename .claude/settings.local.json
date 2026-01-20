@@ -15,7 +15,9 @@
       "Bash(npm init:*)",
       "Bash(npx playwright:*)",
       "mcp__donobu__create_test_file_for_test_run",
-      "Bash(npm run test:e2e:*)"
+      "Bash(npm run test:e2e:*)",
+      "Bash(npm run dev:*)",
+      "Bash(tree:*)"
     ]
   }
 }
