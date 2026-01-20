@@ -9,7 +9,9 @@
       "Bash(npm install:*)",
       "Bash(npm run build:*)",
       "Bash(git commit:*)",
-      "Bash(npm run test:run:*)"
+      "Bash(npm run test:run:*)",
+      "mcp__donobu__test_website_feature_in_browser",
+      "mcp__donobu__check_test_run_status_and_results"
     ]
   }
 }
