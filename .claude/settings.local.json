@@ -11,7 +11,11 @@
       "Bash(git commit:*)",
       "Bash(npm run test:run:*)",
       "mcp__donobu__test_website_feature_in_browser",
-      "mcp__donobu__check_test_run_status_and_results"
+      "mcp__donobu__check_test_run_status_and_results",
+      "Bash(npm init:*)",
+      "Bash(npx playwright:*)",
+      "mcp__donobu__create_test_file_for_test_run",
+      "Bash(npm run test:e2e:*)"
     ]
   }
 }
