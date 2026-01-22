@@ -24,7 +24,7 @@ test.describe('Todo App', () => {
     await expect(page.getByText('1 of 4 tasks completed')).toBeVisible()
 
     // Click on an incomplete task to mark it as complete
-    await page.getByText('Add your first task using the input above').click()
+    await page.getByText('Ask Cursor to create a new feature and test it').click()
 
     // Verify the task count shows 2 of 4 tasks completed
     await expect(page.getByText('2 of 4 tasks completed')).toBeVisible()
@@ -44,7 +44,7 @@ test.describe('Todo App', () => {
     await page.goto('/')
 
     // The first task is already complete - click to uncomplete
-    await page.getByText('Welcome to your todo list!').click()
+    await page.getByText('Install Donobu MCP server').click()
 
     // Should now show 0 of 3 completed
     await expect(page.getByText('0 of 3 tasks completed')).toBeVisible()
